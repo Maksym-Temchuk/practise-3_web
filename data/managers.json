@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1780255767279",
+    "enterprise": "ПрАТ «Київводоканал»",
+    "fullName": "Мельник Олександр Іванович",
+    "certificate": "№ ЕМ-2024-089",
+    "contacts": "a.melnyk@vodokanal.kiev.ua / +380501112233",
+    "registrationDate": "2026-05-31T19:29:27.279Z"
+  },
+  {
+    "id": "1780255825662",
+    "enterprise": "ТОВ «Дніпровський металургійний завод»",
+    "fullName": "Коваленко Ірина Сергіївна",
+    "certificate": "№ ЕМ-2025-102",
+    "contacts": "i.kovalenko@dmz.dp.ua / +380679998877",
+    "registrationDate": "2026-05-31T19:30:25.662Z"
+  },
+  {
+    "id": "1780255841169",
+    "enterprise": "КП «Теплокомуненерго» м. Рівне",
+    "fullName": "Ткачук Василь Петрович",
+    "certificate": "№ ЕМ-2023-045",
+    "contacts": "tkachuk_vp@teplo.rv.ua / +380635554433",
+    "registrationDate": "2026-05-31T19:30:41.169Z"
+  },
+  {
+    "id": "1780255858785",
+    "enterprise": "ТОВ «Агропромхолдинг Астарта»",
+    "fullName": "Шевченко Наталія Вікторівна",
+    "certificate": "№ ЕМ-2026-001",
+    "contacts": "n.shevchenko@astarta.ua / +380993332211",
+    "registrationDate": "2026-05-31T19:30:58.785Z"
+  },
+  {
+    "id": "1780255873132",
+    "enterprise": "АТ «Укрзалізниця»",
+    "fullName": "Бойко Андрій Миколайович",
+    "certificate": "№ ЕМ-2024-210",
+    "contacts": "boyko_energo@uz.gov.ua / +380671112244",
+    "registrationDate": "2026-05-31T19:31:13.132Z"
+  }
+]
